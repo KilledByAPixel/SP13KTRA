@@ -59,4 +59,5 @@ Finish a race to unlock the next circuit. Explode and you race it again.
 
 - OneHundredYen
 - Jonathan Colón
+- Sofranor Lenon Carrion
 - Start-Up Videogames, for a real Dreamcast to test on
