@@ -12,6 +12,8 @@ Created by Frank Force for JS13k 2026
 
 💿 [SP13KTRA for Dreamcast](https://github.com/KilledByAPixel/SP13KTRA/releases/latest)
 
+📦 [The 13 KB JS13k entry (zip)](sp13ktra-js13k.zip)
+
 🎬 [Watch the trailer](https://www.youtube.com/watch?v=lnD3-jk7ZsI)
 
 ![SP13KTRA](cover.jpg)
