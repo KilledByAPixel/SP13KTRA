@@ -54,3 +54,9 @@ Finish a race to unlock the next circuit. Explode and you race it again.
 > *Drink the spectrum.*
 
 > ⬜🟥🟧🟨🟩🟦🟪⬛
+
+## 🙌 Special Thanks
+
+- OneHundredYen
+- Jonathan Colón
+- Start-Up Videogames, for a real Dreamcast to test on
